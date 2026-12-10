@@ -1,0 +1,4 @@
+.venv/
+.env
+clips_out/
+clips_work/
